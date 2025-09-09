@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form
+        class="form-box"
+        action="/cadastro"
+        method="POST"
+        enctype="multipart/form-data"
+      >
+        <h1>Cadastro Completo</h1>
+
+        <label>Nome completo</label>
+        <input type="text" name="nome" required />
+
+        <div class="linha">
+          <div>
+            <label>Data de nascimento</label>
+            <input type="date" name="data_nasc" required />
+          </div>
+          <div>
+            <label>CPF</label>
+            <input type="text" name="cpf" required />
+          </div>
+          <div>
+            <label>RG</label>
+            <input type="text" name="rg" required />
+          </div>
+        </div>
+
+        <label>Gênero</label>
+        <div class="linha-radio">
+          <label
+            ><input type="radio" name="genero" value="masculino" />
+            Masculino</label
+          >
+          <label
+            ><input type="radio" name="genero" value="feminino" />
+            Feminino</label
+          >
+          <label
+            ><input type="radio" name="genero" value="outro" /> Outro</label
+          >
+        </div>
+
+        <div class="linha">
+          <div>
+            <label>Estado civil</label>
+            <select name="estado_civil" required>
+              <option value="">Selecione</option>
+              <option>Solteiro(a)</option>
+              <option>Casado(a)</option>
+              <option>Divorciado(a)</option>
+              <option>Viúvo(a)</option>
+            </select>
+          </div>
+          <div>
+            <label>Nacionalidade</label>
+            <input type="text" name="nacionalidade" required />
+          </div>
+          <div>
+            <label>Naturalidade</label>
+            <input
+              type="text"
+              name="naturalidade"
+              placeholder="Cidade/Estado"
+              required
+            />
+          </div>
+        </div>
+
+        <h2>Endereço</h2>
+        <div class="linha">
+          <div><label>CEP</label><input type="text" name="cep" required /></div>
+          <div><label>Rua</label><input type="text" name="rua" required /></div>
+          <div>
+            <label>Número</label><input type="text" name="numero" required />
+          </div>
+        </div>
+        <div class="linha">
+          <div>
+            <label>Complemento</label><input type="text" name="complemento" />
+          </div>
+          <div>
+            <label>Bairro</label><input type="text" name="bairro" required />
+          </div>
+          <div>
+            <label>Cidade</label><input type="text" name="cidade" required />
+          </div>
+          <div>
+            <label>Estado</label><input type="text" name="estado" required />
+          </div>
+        </div>
+
+        <h2>Contatos</h2>
+        <div class="linha">
+          <div>
+            <label>Telefone fixo</label><input type="text" name="telefone" />
+          </div>
+          <div>
+            <label>Celular</label><input type="text" name="celular" required />
+          </div>
+        </div>
+
+        <div class="linha">
+          <div>
+            <label>E-mail</label><input type="email" name="email" required />
+          </div>
+          <div>
+            <label>Confirmação de e-mail</label
+            ><input type="email" name="email_conf" required />
+          </div>
+        </div>
+
+        <div class="linha">
+          <div>
+            <label>Senha</label><input type="password" name="senha" required />
+          </div>
+          <div>
+            <label>Confirmação de senha</label
+            ><input type="password" name="senha_conf" required />
+          </div>
+        </div>
+
+        <h2>Uploads</h2>
+        <label>Foto de perfil</label>
+        <input type="file" name="foto" accept="image/*" />
+
+        <label>Upload de documentos</label>
+        <input type="file" name="documentos" multiple />
+
+        <h2>Educação</h2>
+        <div class="linha">
+          <div>
+            <label>Escolaridade</label>
+            <select name="escolaridade" required>
+              <option value="">Selecione</option>
+              <option>Ensino Fundamental</option>
+              <option>Ensino Médio</option>
+              <option>Ensino Superior</option>
+              <option>Pós-graduação</option>
+            </select>
+          </div>
+          <div>
+            <label>Curso de interesse</label>
+            <select name="curso_interesse" required>
+              <option value="">Selecione</option>
+              <option>Informática</option>
+              <option>Administração</option>
+              <option>Design</option>
+              <option>Engenharia</option>
+            </select>
+          </div>
+        </div>
+
+        <h2>Família</h2>
+        <div class="linha">
+          <div><label>Nome do pai</label><input type="text" name="pai" /></div>
+          <div><label>Nome da mãe</label><input type="text" name="mae" /></div>
+        </div>
+
+        <h2>Contato de Emergência</h2>
+        <div class="linha">
+          <div>
+            <label>Nome</label
+            ><input type="text" name="contato_nome" required />
+          </div>
+          <div>
+            <label>Telefone</label
+            ><input type="text" name="contato_tel" required />
+          </div>
+          <div>
+            <label>Parentesco</label
+            ><input type="text" name="contato_parentesco" required />
+          </div>
+        </div>
+
+        <h2>Preferências</h2>
+        <label
+          ><input type="checkbox" name="necessidades" /> Possui necessidades
+          especiais?</label
+        >
+        <textarea
+          name="descricao_necessidades"
+          placeholder="Descreva aqui..."
+        ></textarea>
+
+        <label>Preferência de turno</label>
+        <div class="linha-radio">
+          <label><input type="radio" name="turno" value="manha" /> Manhã</label>
+          <label><input type="radio" name="turno" value="tarde" /> Tarde</label>
+          <label><input type="radio" name="turno" value="noite" /> Noite</label>
+        </div>
+
+        <label>
+          <input type="checkbox" name="termos" required />
+          Aceito os termos e condições
+        </label>
+
+        <button type="submit">Cadastrar</button>
+      </form>
+    </div>
+  </body>
+</html>

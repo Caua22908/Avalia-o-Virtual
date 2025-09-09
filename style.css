@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #15ff00, #00f2fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 50%;
+  max-width: 900px;
+  background: white;
+  padding: 20px;
+
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.form-box h1,
+.form-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-box label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+input,
+select,
+textarea,
+button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px;
+  background: #4facfe;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00c6ff;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.options a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #4facfe;
+}
+
+.link {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.linha {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.linha div {
+  flex: 1;
+  min-width: 150px;
+  display: flex;
+  flex-direction: column;
+}
+
+.linha-radio {
+  display: flex;
+  gap: 15px;
+  margin: 10px 0;
+}
+
+@media (max-width: 600px) {
+  .linha {
+    flex-direction: column;
+  }
+  .options {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
